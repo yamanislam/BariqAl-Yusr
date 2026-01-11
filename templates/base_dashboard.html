@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{% block title %}Dashboard - Bariq Al-Yusr{% endblock %}</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Tajawal:wght@400;500;700;800&display=swap"
+        rel="stylesheet">
+    <!-- Ionicons for Icons -->
+    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+</head>
+
+<body class="dashboard-body">
+
+    <div class="dashboard-layout">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="sidebar-brand">
+                <ion-icon name="flash" style="color: var(--secondary-color); margin-right: 0.5rem;"></ion-icon>
+                <span>Bariq Admin</span>
+            </div>
+
+            <nav class="sidebar-nav">
+                <ul>
+                    <li class="nav-item">
+                        <a href="/dashboard" class="nav-link {% if request.path == '/dashboard' %}active{% endif %}">
+                            <ion-icon name="grid-outline" class="icon"></ion-icon>
+                            <span>Dashboard</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="/admin" class="nav-link {% if request.path == '/admin' %}active{% endif %}">
+                            <ion-icon name="people-outline" class="icon"></ion-icon>
+                            <span>Admin Panel</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#" class="nav-link">
+                            <ion-icon name="card-outline" class="icon"></ion-icon>
+                            <span>Transactions</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#" class="nav-link">
+                            <ion-icon name="storefront-outline" class="icon"></ion-icon>
+                            <span>Merchants</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#" class="nav-link">
+                            <ion-icon name="settings-outline" class="icon"></ion-icon>
+                            <span>Settings</span>
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+
+            <div class="sidebar-footer">
+                <a href="/logout" class="nav-link" style="color: #ef4444;">
+                    <ion-icon name="log-out-outline" class="icon"></ion-icon>
+                    <span>Logout</span>
+                </a>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <div class="main-wrapper">
+            <header class="dashboard-header">
+                <div class="header-search">
+                    <input type="text" placeholder="Search data...">
+                </div>
+
+                <div class="user-menu">
+                    <button class="btn btn-outline" style="border:none; padding: 0.5rem;">
+                        <ion-icon name="notifications-outline" style="font-size: 1.5rem;"></ion-icon>
+                    </button>
+                    <div class="user-avatar">
+                        {{ user.username[0] if user.username else user.full_name[0] }}
+                    </div>
+                    <div>
+                        <div style="font-weight: 600; font-size: 0.9rem;">{{ user.username if user.username else
+                            user.full_name }}</div>
+                        <div style="font-size: 0.75rem; color: var(--text-muted);">{{ session.get('role')|title }}</div>
+                    </div>
+                </div>
+            </header>
+
+            <main class="content-wrapper">
+                {% block content %}{% endblock %}
+            </main>
+        </div>
+    </div>
+
+    {% block scripts %}{% endblock %}
+
+</body>
+
+</html>

@@ -1,0 +1,48 @@
+{% extends 'base.html' %}
+
+{% block title %}Login - Bariq Al-Yusr{% endblock %}
+
+{% block content %}
+<section class="auth-section">
+    <div class="auth-card">
+        <div style="text-align: center; margin-bottom: 1.5rem;">
+            <a href="/" style="font-size: 1.5rem; font-weight: 800; color: var(--primary-color);">Bariq Al-Yusr</a>
+        </div>
+
+        <h2>Welcome Back</h2>
+        <p class="auth-subtitle">Login to access your dashboard</p>
+
+        <form action="/login" method="POST">
+            <div class="form-group">
+                <label for="username" class="form-label">Username</label>
+                <input type="text" id="username" name="username" class="form-control" placeholder="admin" required>
+            </div>
+
+            <div class="form-group">
+                <label for="password" class="form-label">Password</label>
+                <input type="password" id="password" name="password" class="form-control" placeholder="••••••••"
+                    required>
+            </div>
+
+            <div class="form-group"
+                style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 2rem;">
+                <label
+                    style="display: flex; align-items: center; gap: 0.5rem; font-size: 0.9rem; color: var(--text-secondary); cursor: pointer;">
+                    <input type="checkbox" style="accent-color: var(--secondary-color);"> Remember me
+                </label>
+                <a href="#" style="font-size: 0.9rem; color: var(--secondary-color);" dir="ltr">Forgot password?</a>
+            </div>
+
+            <div class="form-group">
+                <button type="submit" class="btn btn-primary btn-block">Sign In</button>
+            </div>
+
+            <div class="auth-footer">
+                <p>Don't have an account? <a href="/register">Create an account</a></p>
+                <p style="margin-top: 1rem;"><a href="/" style="color: var(--text-muted); font-size: 0.85rem;"><ion-icon
+                            name="arrow-back-outline" style="vertical-align: middle;"></ion-icon> Back to Home</a></p>
+            </div>
+        </form>
+    </div>
+</section>
+{% endblock %}

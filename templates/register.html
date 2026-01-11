@@ -1,0 +1,71 @@
+{% extends 'base.html' %}
+
+{% block title %}Register - Bariq Al-Yusr{% endblock %}
+
+{% block content %}
+<section class="auth-section">
+    <div class="auth-card" style="max-width: 500px;">
+        <div style="text-align: center; margin-bottom: 1.5rem;">
+            <a href="/" style="font-size: 1.5rem; font-weight: 800; color: var(--primary-color);">Bariq Al-Yusr</a>
+        </div>
+
+        <h2>Create Account</h2>
+        <p class="auth-subtitle">Join us to experience seamless payments</p>
+
+        <form action="/register" method="POST">
+            <div class="form-group">
+                <label for="full_name" class="form-label">Full Name</label>
+                <input type="text" id="full_name" name="full_name" class="form-control" placeholder="John Doe" required>
+            </div>
+
+            <div class="form-group">
+                <label for="email" class="form-label">Email Address</label>
+                <input type="email" id="email" name="email" class="form-control" placeholder="john@example.com"
+                    required>
+            </div>
+
+            <div class="form-group">
+                <label for="national_id" class="form-label">National ID</label>
+                <input type="text" id="national_id" name="national_id" class="form-control" placeholder="10xxxxxxxx"
+                    pattern="\d{10}" title="National ID must be 10 digits" required>
+            </div>
+
+            <div class="form-group">
+                <label for="phone" class="form-label">Phone Number</label>
+                <input type="tel" id="phone" name="phone" class="form-control" placeholder="05xxxxxxxx"
+                    pattern="05\d{8}" title="Phone number must start with 05 and be 10 digits" required>
+            </div>
+
+            <div class="grid" style="display: grid; grid-template-columns: 1fr 1fr; gap: 1rem;">
+                <div class="form-group">
+                    <label for="password" class="form-label">Password</label>
+                    <input type="password" id="password" name="password" class="form-control" placeholder="••••••••"
+                        required>
+                </div>
+                <div class="form-group">
+                    <label for="confirm_password" class="form-label">Confirm Password</label>
+                    <input type="password" id="confirm_password" name="confirm_password" class="form-control"
+                        placeholder="••••••••" required>
+                </div>
+            </div>
+
+            <div class="form-group" style="margin-top: 0.5rem; margin-bottom: 1.5rem;">
+                <label
+                    style="display: flex; align-items: start; gap: 0.5rem; font-size: 0.85rem; color: var(--text-secondary);">
+                    <input type="checkbox" required style="margin-top: 4px; accent-color: var(--secondary-color);">
+                    <span>I agree to the <a href="#" style="color: var(--secondary-color);">Terms of Service</a> and <a
+                            href="#" style="color: var(--secondary-color);">Privacy Policy</a>.</span>
+                </label>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-block">Create Account</button>
+
+            <div class="auth-footer">
+                <p>Already have an account? <a href="/login">Login</a></p>
+                <p style="margin-top: 1rem;"><a href="/" style="color: var(--text-muted); font-size: 0.85rem;"><ion-icon
+                            name="arrow-back-outline" style="vertical-align: middle;"></ion-icon> Back to Home</a></p>
+            </div>
+        </form>
+    </div>
+</section>
+{% endblock %}

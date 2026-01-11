@@ -1,0 +1,107 @@
+{% extends 'base_dashboard.html' %}
+
+{% block title %}Admin Panel - Bariq Al-Yusr{% endblock %}
+
+{% block content %}
+<div class="page-header">
+    <h1 class="page-title">Admin Panel</h1>
+    <button class="btn btn-primary">
+        <ion-icon name="add-outline"></ion-icon> Add New User
+    </button>
+</div>
+
+<!-- Admin Content Grid -->
+<div class="card">
+    <div class="table-header">
+        <h3 class="table-title">User Management</h3>
+        <div class="filters">
+            <input type="text" placeholder="Search users..."
+                style="padding: 0.5rem; border:1px solid #ddd; border-radius: 4px;">
+        </div>
+    </div>
+
+    <table class="styled-table">
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>User</th>
+                <th>Role</th>
+                <th>Status</th>
+                <th>Last Login</th>
+                <th>Actions</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>1</td>
+                <td>
+                    <div style="display: flex; align-items: center; gap: 0.75rem;">
+                        <div
+                            style="width: 32px; height: 32px; background: #e0e7ff; color: #4338ca; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: bold; font-size: 0.8rem;">
+                            AD</div>
+                        <div>
+                            <div style="font-weight: 500;">Admin User</div>
+                            <div style="font-size: 0.8rem; color: var(--text-muted);">admin@bariq.com</div>
+                        </div>
+                    </div>
+                </td>
+                <td><span class="badge badge-neutral">Super Admin</span></td>
+                <td><span class="badge badge-success">Active</span></td>
+                <td>Just now</td>
+                <td>
+                    <button class="btn-outline" style="border:none; padding:4px;"><ion-icon
+                            name="create-outline"></ion-icon></button>
+                    <button class="btn-outline" style="border:none; padding:4px; color: var(--danger-color);"><ion-icon
+                            name="trash-outline"></ion-icon></button>
+                </td>
+            </tr>
+            <tr>
+                <td>2</td>
+                <td>
+                    <div style="display: flex; align-items: center; gap: 0.75rem;">
+                        <div
+                            style="width: 32px; height: 32px; background: #fae8ff; color: #a21caf; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: bold; font-size: 0.8rem;">
+                            FK</div>
+                        <div>
+                            <div style="font-weight: 500;">Fatima Khalid</div>
+                            <div style="font-size: 0.8rem; color: var(--text-muted);">fatima@bariq.com</div>
+                        </div>
+                    </div>
+                </td>
+                <td><span class="badge badge-neutral">Support Agent</span></td>
+                <td><span class="badge badge-success">Active</span></td>
+                <td>2 hours ago</td>
+                <td>
+                    <button class="btn-outline" style="border:none; padding:4px;"><ion-icon
+                            name="create-outline"></ion-icon></button>
+                    <button class="btn-outline" style="border:none; padding:4px; color: var(--danger-color);"><ion-icon
+                            name="trash-outline"></ion-icon></button>
+                </td>
+            </tr>
+            <tr>
+                <td>3</td>
+                <td>
+                    <div style="display: flex; align-items: center; gap: 0.75rem;">
+                        <div
+                            style="width: 32px; height: 32px; background: #fee2e2; color: #b91c1c; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: bold; font-size: 0.8rem;">
+                            JS</div>
+                        <div>
+                            <div style="font-weight: 500;">John Smith</div>
+                            <div style="font-size: 0.8rem; color: var(--text-muted);">john@bariq.com</div>
+                        </div>
+                    </div>
+                </td>
+                <td><span class="badge badge-neutral">Finance</span></td>
+                <td><span class="badge badge-danger">Suspended</span></td>
+                <td>5 days ago</td>
+                <td>
+                    <button class="btn-outline" style="border:none; padding:4px;"><ion-icon
+                            name="create-outline"></ion-icon></button>
+                    <button class="btn-outline" style="border:none; padding:4px; color: var(--danger-color);"><ion-icon
+                            name="trash-outline"></ion-icon></button>
+                </td>
+            </tr>
+        </tbody>
+    </table>
+</div>
+{% endblock %}

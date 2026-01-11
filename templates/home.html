@@ -1,0 +1,222 @@
+{% extends 'base.html' %}
+
+{% block title %}Bariq Al-Yusr - Shop Now, Pay Later{% endblock %}
+
+{% block content %}
+<!-- Hero Section -->
+<section class="hero-section">
+    <div class="container hero-content">
+        <div class="hero-text">
+            <div class="welcome-badge">Welcome to Bariq Al-Yusr</div>
+            <h1>Financial Freedom<br>in Your Pocket</h1>
+            <p>Shop at your favorite stores and pay later in easy installments. No hidden fees, instant approval, and
+                fully sharia-compliant.</p>
+            <div class="hero-buttons">
+                <a href="/register" class="btn btn-primary btn-lg">
+                    <ion-icon name="logo-google-playstore"></ion-icon> Download App
+                </a>
+                <a href="#merchants" class="btn btn-secondary btn-lg">
+                    <ion-icon name="storefront-outline"></ion-icon> Explore Stores
+                </a>
+            </div>
+            <div
+                style="margin-top: 2rem; display: flex; align-items: center; gap: 1rem; color: var(--text-muted); font-size: 0.9rem;">
+                <span><ion-icon name="checkmark-circle" style="color: var(--success-color)"></ion-icon> Instant
+                    Approval</span>
+                <span><ion-icon name="checkmark-circle" style="color: var(--success-color)"></ion-icon> 0%
+                    Interest</span>
+                <span><ion-icon name="checkmark-circle" style="color: var(--success-color)"></ion-icon> Sharia
+                    Compliant</span>
+            </div>
+        </div>
+        <div class="hero-image">
+            <!-- Simulated App Mockup -->
+            <div class="image-placeholder"
+                style="background: linear-gradient(135deg, #111827, #1f2937); border-radius: 40px; border: 8px solid #000; box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25); display: flex; align-items: center; justify-content: center; position: relative;">
+                <div style="text-align: center; color: white;">
+                    <div style="font-size: 2rem; margin-bottom: 1rem;">📱</div>
+                    <h3>Bariq App</h3>
+                    <p style="opacity: 0.7;">Coming Soon</p>
+                </div>
+                <!-- Simulating screen reflection -->
+                <div
+                    style="position: absolute; top:0; left:0; right:0; height: 50%; background: linear-gradient(180deg, rgba(255,255,255,0.1) 0%, rgba(255,255,255,0) 100%); border-radius: 32px 32px 0 0;">
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Features Section -->
+<section id="features" style="padding: 5rem 0; background: #fff;">
+    <div class="container">
+        <div style="text-align: center; margin-bottom: 4rem;">
+            <h2 style="font-size: 2.5rem; margin-bottom: 1rem; color: var(--primary-color);" dir="ltr">Why Choose Bariq
+                Al-Yusr?
+            </h2>
+            <p style="font-size: 1.125rem; color: var(--text-secondary);">Experience the future of seamless, ethical
+                payments.</p>
+        </div>
+
+        <div class="features-grid"
+            style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2rem;">
+            <!-- Feature 1 -->
+            <div
+                style="padding: 2rem; background: var(--bg-body); border-radius: var(--radius-lg); text-align: center; transition: transform 0.3s ease;">
+                <div
+                    style="width: 64px; height: 64px; background: #e0e7ff; color: var(--primary-color); border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 1.5rem; font-size: 2rem;">
+                    <ion-icon name="rocket-outline"></ion-icon>
+                </div>
+                <h3 style="margin-bottom: 1rem;">Instant Approval</h3>
+                <p style="color: var(--text-secondary);">Get approved in seconds using national ID. No paperwork, no
+                    waiting.</p>
+            </div>
+
+            <!-- Feature 2 -->
+            <div
+                style="padding: 2rem; background: var(--bg-body); border-radius: var(--radius-lg); text-align: center; transition: transform 0.3s ease;">
+                <div
+                    style="width: 64px; height: 64px; background: #ffedd5; color: var(--secondary-color); border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 1.5rem; font-size: 2rem;">
+                    <ion-icon name="wallet-outline"></ion-icon>
+                </div>
+                <h3 style="margin-bottom: 1rem;">0% Interest</h3>
+                <p style="color: var(--text-secondary);">Split your payments over 3 or 4 months with absolutely zero
+                    interest or hidden fees.</p>
+            </div>
+
+            <!-- Feature 3 -->
+            <div
+                style="padding: 2rem; background: var(--bg-body); border-radius: var(--radius-lg); text-align: center; transition: transform 0.3s ease;">
+                <div
+                    style="width: 64px; height: 64px; background: #d1fae5; color: var(--success-color); border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 1.5rem; font-size: 2rem;">
+                    <ion-icon name="shield-checkmark-outline"></ion-icon>
+                </div>
+                <h3 style="margin-bottom: 1rem;">Secure & Safe</h3>
+                <p style="color: var(--text-secondary);">Bank-grade security ensures your data and transactions are
+                    always protected.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- How It Works Section -->
+<section id="how-it-works" style="padding: 5rem 0; background-color: var(--bg-body);">
+    <div class="container">
+        <div style="text-align: center; margin-bottom: 4rem;">
+            <h2 style="font-size: 2.5rem; margin-bottom: 1rem;">How It Works</h2>
+            <p style="color: var(--text-secondary);">Simple steps to get what you want, when you want it.</p>
+        </div>
+
+        <div class="steps-grid"
+            style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 2rem;">
+            <!-- Step 1 -->
+            <div style="text-align: center;">
+                <div
+                    style="width: 50px; height: 50px; background: var(--secondary-color); color: white; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 1.5rem; font-weight: bold; margin: 0 auto 1.5rem;">
+                    1</div>
+                <h3 style="margin-bottom: 0.5rem;">Download the App</h3>
+                <p style="color: var(--text-secondary);">Get the Bariq Al-Yusr app from your app store and sign up in
+                    minutes.</p>
+            </div>
+            <!-- Step 2 -->
+            <div style="text-align: center;">
+                <div
+                    style="width: 50px; height: 50px; background: var(--secondary-color); color: white; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 1.5rem; font-weight: bold; margin: 0 auto 1.5rem;">
+                    2</div>
+                <h3 style="margin-bottom: 0.5rem;">Shop & Select</h3>
+                <p style="color: var(--text-secondary);">Browse our partners and choose Bariq Al-Yusr at checkout.</p>
+            </div>
+            <!-- Step 3 -->
+            <div style="text-align: center;">
+                <div
+                    style="width: 50px; height: 50px; background: var(--secondary-color); color: white; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 1.5rem; font-weight: bold; margin: 0 auto 1.5rem;">
+                    3</div>
+                <h3 style="margin-bottom: 0.5rem;">Pay Later</h3>
+                <p style="color: var(--text-secondary);">Enjoy your purchase now and pay over 3 or 4 simple
+                    installments.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Merchants Section -->
+<section id="merchants" class="merchants-section" style="padding: 5rem 0; background-color: var(--bg-body);">
+    <div class="container">
+        <div style="text-align: center; margin-bottom: 3rem;">
+            <h2 style="font-size: 2.5rem; margin-bottom: 0.5rem;">Our Partner Merchants</h2>
+            <p style="color: var(--text-secondary);">Shop from top brands across electronics, fashion, and more.</p>
+        </div>
+
+        <div class="merchants-grid" style="display: flex; justify-content: center; flex-wrap: wrap; gap: 2rem;">
+            <!-- Merchant Logos -->
+            <a href="https://www.apple.com/sa" target="_blank" class="merchant-logo"
+                style="width: 180px; height: 100px; background: #fff; border-radius: var(--radius-md); display: flex; align-items: center; justify-content: center; box-shadow: var(--shadow-sm); font-weight: 700; color: #cbd5e1; font-size: 1.5rem; text-decoration: none; transition: all 0.3s ease;">
+                <ion-icon name="logo-apple"></ion-icon>
+            </a>
+            <a href="https://www.amazon.sa" target="_blank" class="merchant-logo"
+                style="width: 180px; height: 100px; background: #fff; border-radius: var(--radius-md); display: flex; align-items: center; justify-content: center; box-shadow: var(--shadow-sm); font-weight: 700; color: #cbd5e1; font-size: 1.5rem; text-decoration: none; transition: all 0.3s ease;">
+                <ion-icon name="logo-amazon"></ion-icon>
+            </a>
+            <a href="https://www.extra.com" target="_blank" class="merchant-logo"
+                style="width: 180px; height: 100px; background: #fff; border-radius: var(--radius-md); display: flex; align-items: center; justify-content: center; box-shadow: var(--shadow-sm); font-weight: 700; color: #cbd5e1; font-size: 1.5rem; text-decoration: none; transition: all 0.3s ease;">
+                Extra
+            </a>
+            <a href="https://www.jarir.com" target="_blank" class="merchant-logo"
+                style="width: 180px; height: 100px; background: #fff; border-radius: var(--radius-md); display: flex; align-items: center; justify-content: center; box-shadow: var(--shadow-sm); font-weight: 700; color: #cbd5e1; font-size: 1.5rem; text-decoration: none; transition: all 0.3s ease;">
+                Jarir
+            </a>
+        </div>
+
+        <div style="text-align: center; margin-top: 3rem;">
+            <a href="#" class="btn btn-outline">View All Stores</a>
+        </div>
+    </div>
+</section>
+
+<!-- CTA Section -->
+<section style="padding: 5rem 0; background: var(--primary-color); color: white; text-align: center;">
+    <div class="container">
+        <h2 style="font-size: 2.5rem; margin-bottom: 1.5rem; color: white;">Ready to start shopping?</h2>
+        <p style="font-size: 1.25rem; margin-bottom: 2.5rem; opacity: 0.9;">Join thousands of users who are already
+            enjoying financial freedom.</p>
+        <a href="/register" class="btn btn-secondary btn-lg" style="padding: 1rem 3rem; font-size: 1.2rem;">Create Your
+            Account</a>
+    </div>
+</section>
+{% endblock %}
+
+<!-- Contact Section -->
+<section id="contact" style="padding: 5rem 0; background: #fff;">
+    <div class="container">
+        <div style="text-align: center; margin-bottom: 3rem;">
+            <h2 style="font-size: 2.5rem; margin-bottom: 0.5rem;">Contact Us</h2>
+            <p style="color: var(--text-secondary);">We are here to help you 24/7.</p>
+        </div>
+        <div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 3rem; text-align: center;">
+            <a href="tel:8001234567"
+                style="display: block; text-decoration: none; color: inherit; transition: transform 0.3s ease;"
+                onmouseover="this.style.transform='translateY(-5px)'" onmouseout="this.style.transform='translateY(0)'">
+                <ion-icon name="call-outline"
+                    style="font-size: 2.5rem; color: var(--primary-color); margin-bottom: 1rem;"></ion-icon>
+                <h4 style="font-size: 1.25rem; margin-bottom: 0.5rem; color: var(--text-main);">Call Us</h4>
+                <p style="color: var(--text-secondary);">800-123-4567</p>
+            </a>
+            <a href="mailto:support@bariq-alyusr.com"
+                style="display: block; text-decoration: none; color: inherit; transition: transform 0.3s ease;"
+                onmouseover="this.style.transform='translateY(-5px)'" onmouseout="this.style.transform='translateY(0)'">
+                <ion-icon name="mail-outline"
+                    style="font-size: 2.5rem; color: var(--primary-color); margin-bottom: 1rem;"></ion-icon>
+                <h4 style="font-size: 1.25rem; margin-bottom: 0.5rem; color: var(--text-main);">Email Us</h4>
+                <p style="color: var(--text-secondary);">support@bariq-alyusr.com</p>
+            </a>
+            <a href="https://goo.gl/maps/Riyadh" target="_blank"
+                style="display: block; text-decoration: none; color: inherit; transition: transform 0.3s ease;"
+                onmouseover="this.style.transform='translateY(-5px)'" onmouseout="this.style.transform='translateY(0)'">
+                <ion-icon name="location-outline"
+                    style="font-size: 2.5rem; color: var(--primary-color); margin-bottom: 1rem;"></ion-icon>
+                <h4 style="font-size: 1.25rem; margin-bottom: 0.5rem; color: var(--text-main);">Visit Us</h4>
+                <p style="color: var(--text-secondary);">Riyadh, Saudi Arabia</p>
+            </a>
+        </div>
+    </div>
+</section>

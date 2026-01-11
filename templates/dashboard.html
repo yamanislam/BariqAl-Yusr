@@ -1,0 +1,131 @@
+{% extends 'base_dashboard.html' %}
+
+{% block title %}Dashboard Overview - Bariq Al-Yusr{% endblock %}
+
+{% block content %}
+<div class="page-header">
+    <h1 class="page-title">Dashboard Overview</h1>
+    <div class="actions">
+        <!-- Date Filter or Action Buttons -->
+        <button class="btn btn-primary">
+            <ion-icon name="download-outline"></ion-icon> Download Report
+        </button>
+    </div>
+</div>
+
+<!-- Stats Grid -->
+<div class="stats-grid">
+    <!-- Card 1 -->
+    <div class="card stat-card">
+        <div class="stat-title">Total Customers</div>
+        <div class="stat-value">1,245</div>
+        <div class="stat-change positive">
+            <ion-icon name="arrow-up"></ion-icon> 12.5% from last month
+        </div>
+    </div>
+
+    <!-- Card 2 -->
+    <div class="card stat-card">
+        <div class="stat-title">Total Revenue</div>
+        <div class="stat-value">SAR 450.2k</div>
+        <div class="stat-change positive">
+            <ion-icon name="arrow-up"></ion-icon> 8.2% from last month
+        </div>
+    </div>
+
+    <!-- Card 3 -->
+    <div class="card stat-card">
+        <div class="stat-title">Active Merchants</div>
+        <div class="stat-value">85</div>
+        <div class="stat-change negative">
+            <ion-icon name="arrow-down"></ion-icon> 2.1% from last month
+        </div>
+    </div>
+
+    <!-- Card 4 -->
+    <div class="card stat-card">
+        <div class="stat-title">Pending Requests</div>
+        <div class="stat-value">12</div>
+        <div class="stat-change" style="color: var(--warning-color)">
+            <ion-icon name="time-outline"></ion-icon> Requires attention
+        </div>
+    </div>
+</div>
+
+<!-- Recent Transactions Table -->
+<div class="table-container">
+    <div class="table-header">
+        <h3 class="table-title">Recent Transactions</h3>
+        <a href="#" class="btn btn-outline" style="padding: 0.25rem 0.75rem; font-size: 0.85rem;">View All</a>
+    </div>
+    <table class="styled-table">
+        <thead>
+            <tr>
+                <th>Transaction ID</th>
+                <th>Customer</th>
+                <th>Merchant</th>
+                <th>Amount</th>
+                <th>Date</th>
+                <th>Status</th>
+                <th>Action</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>#TX-7829</td>
+                <td>Ahmed Ali</td>
+                <td>Extra Stores</td>
+                <td>SAR 1,200</td>
+                <td>Oct 24, 2024</td>
+                <td><span class="badge badge-success">Paid</span></td>
+                <td><a href="#" class="text-primary">View</a></td>
+            </tr>
+            <tr>
+                <td>#TX-7830</td>
+                <td>Sarah Khalil</td>
+                <td>Jarir Bookstore</td>
+                <td>SAR 450</td>
+                <td>Oct 24, 2024</td>
+                <td><span class="badge badge-warning">Pending</span></td>
+                <td><a href="#" class="text-primary">View</a></td>
+            </tr>
+            <tr>
+                <td>#TX-7831</td>
+                <td>Mohammed Salem</td>
+                <td>IKEA</td>
+                <td>SAR 3,400</td>
+                <td>Oct 23, 2024</td>
+                <td><span class="badge badge-danger">Overdue</span></td>
+                <td><a href="#" class="text-primary">View</a></td>
+            </tr>
+            <tr>
+                <td>#TX-7832</td>
+                <td>Lina Ahmad</td>
+                <td>Noon</td>
+                <td>SAR 120</td>
+                <td>Oct 23, 2024</td>
+                <td><span class="badge badge-success">Paid</span></td>
+                <td><a href="#" class="text-primary">View</a></td>
+            </tr>
+        </tbody>
+    </table>
+</div>
+
+<!-- Quick Actions Area (Simulated) -->
+<div class="grid" style="display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem;">
+    <div class="card">
+        <h3 style="margin-bottom: 1rem;">System Health</h3>
+        <p style="color: var(--text-muted); margin-bottom: 1rem;">All systems are operational.</p>
+        <div style="display: flex; gap: 0.5rem;">
+            <span class="badge badge-success">Database: OK</span>
+            <span class="badge badge-success">API: OK</span>
+            <span class="badge badge-success">Payments: OK</span>
+        </div>
+    </div>
+    <div class="card">
+        <h3 style="margin-bottom: 1rem;">Merchant Onboarding</h3>
+        <p style="color: var(--text-muted); margin-bottom: 1rem;">3 new merchant applications pending review.</p>
+        <button class="btn btn-secondary btn-sm">Review Applications</button>
+    </div>
+</div>
+{% endblock %}
